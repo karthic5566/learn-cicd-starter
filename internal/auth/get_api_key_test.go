@@ -47,7 +47,7 @@ func TestGetAPIKey(t *testing.T) {
 
 	for _, tc := range tests {
 		t.Run(tc.name, func(t *testing.T) {
-			gotKey, gotErr := GetAPIKey(tc.headers)
+			gotKey, gotErr := GetAPIKe(tc.headers)
 
 			if gotKey != tc.expectedKey {
 				t.Fatalf("expected key %q, got %q", tc.expectedKey, gotKey)
